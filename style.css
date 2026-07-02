@@ -1,0 +1,223 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#f7f7fc;
+    color:#222;
+    line-height:1.6;
+}
+
+/* Navbar */
+nav{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 70px;
+    background:#5b21b6;
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:#ddd6fe;
+}
+
+/* Home */
+.home{
+    min-height:90vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 90px;
+    gap:50px;
+}
+
+.home-text{
+    width:50%;
+}
+
+.home-text h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.home-text span{
+    color:#7c3aed;
+}
+
+.home-text h3{
+    color:#5b21b6;
+    margin-bottom:20px;
+}
+
+.home-text p{
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+.home-img img{
+    width:320px;
+    height:320px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid #7c3aed;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    background:#7c3aed;
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#5b21b6;
+}
+
+/* Section */
+section{
+    padding:80px 90px;
+}
+
+section h2{
+    text-align:center;
+    font-size:34px;
+    color:#5b21b6;
+    margin-bottom:40px;
+}
+
+/* Skills */
+.skills-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.skill{
+    padding:15px 30px;
+    background:white;
+    border-radius:30px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    font-weight:600;
+}
+
+/* Projects */
+#projects{
+    background:#f3efff;
+}
+
+.project{
+    max-width:900px;
+    margin:25px auto;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Design Cards */
+.design-gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.design-card{
+    background:white;
+    padding:18px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.12);
+    transition:0.3s;
+}
+
+.design-card:hover{
+    transform:translateY(-8px);
+}
+
+.design-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:14px;
+}
+
+.design-card p{
+    text-align:center;
+    margin-top:12px;
+    font-weight:600;
+}
+
+/* Certification */
+#certifications{
+    background:#f3efff;
+}
+
+#certifications ul{
+    max-width:600px;
+    margin:auto;
+    list-style:none;
+}
+
+#certifications li{
+    background:white;
+    margin:15px 0;
+    padding:20px;
+    border-radius:14px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+#contact{
+    text-align:center;
+}
+
+#contact p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+#contact a{
+    color:#5b21b6;
+    text-decoration:none;
+}
+
+/* Footer */
+footer{
+    background:#5b21b6;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
